@@ -10,6 +10,6 @@ Tên nhóm: bài cá nhân · Lớp: L3A · Repo: K5-L3A-Track3-Day21-NguyenThiT
 
 ## NguyenThiThuHa-2A202603719
 
-- Checkpoint đã làm: CP1, CP2, CP3, CP4 (chạy trên Colab T4)
+- Checkpoint đã làm: CP1, CP2, CP3, CP4 (chạy trên Kaggle T4)
 - Đã làm gì: Chạy mask audit và viết nhận xét về phần được tính loss. Dùng Claude để đọc repo, chạy bước 1 và soạn nháp nhận xét.
 - Đóng góp: 100%
