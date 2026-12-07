@@ -1,12 +1,12 @@
 # LAB 21 · Báo cáo (1 trang)
 
-Nhóm: [điền tên thành viên] · Máy: [điền: Colab T4 / GPU / Mac / CPU] · Adapter: [điền: live do nhóm train / recorded của GV]
-Đường: [điền: LogiX / tự do: dữ liệu của nhóm, benchmark của nhóm, hay cả hai] · Model: [điền: Qwen3-0.6B hoặc model nhóm chọn]
-Repo: [điền tên repo theo SUBMISSION.md] · Thành viên và đóng góp: xem `TEAM.md`
-Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: [điền, hoặc "không"]
+Nhóm: Nguyễn Thị Thu Hà (cá nhân) · Máy: [điền: Colab T4 / GPU / Mac / CPU] · Adapter: [điền: live do nhóm train / recorded của GV]
+Đường: LogiX · Model: Qwen3-0.6B
+Repo: K5-L3A-Track3-Day21-NguyenThiThuHa-2A202603719-LoRASFT · Thành viên và đóng góp: xem `TEAM.md`
+Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: Claude (đọc repo, chạy bước 1, soạn nháp mask audit)
 
 ## 1 · Mask audit
-[viết 2–3 câu: phần nào được tính loss, phần nào bị loại, vì sao]
+Chỉ quyết định cuối của dòng (`<tool_call>…</tool_call><|im_end|>`) mang loss: 37/1194 token (3.1%) ở dòng mẫu A-0002 bước 3. System prompt, schema tool, lời user, lượt assistant trước và mọi `<tool_response>` là context, không tính loss, vì tool result là lời của thế giới và tính loss lên nó dạy model tự bịa observation. Mode `everything` cho 100% token mang loss nên tín hiệu của quyết định thật bị loãng.
 
 ## 2 · Train
 Config: [điền r, α, target modules, lr, epochs] · rows: [số] · thời gian: [số] phút.
