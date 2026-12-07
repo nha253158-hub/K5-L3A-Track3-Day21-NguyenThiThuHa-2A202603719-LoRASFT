@@ -4,7 +4,7 @@ Tên nhóm: bài cá nhân · Lớp: L3A · Repo: K5-L3A-Track3-Day21-NguyenThiT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Nguyễn Thị Thu Hà (trưởng nhóm) | 2A202603719 | Làm toàn bộ lab (cá nhân) | chưa |
+| 1 | Nguyễn Thị Thu Hà  | 2A202603719 | Làm toàn bộ lab (cá nhân) | rồi |
 
 # Cá nhân
 
